@@ -63,11 +63,11 @@ Proposed a service-oriented CPS framework combining physics-based MPC with Dubin
 
 ### 🛠️ Tech Stack
 
-**Languages:** Python · C++ · C · MATLAB · Java · Verilog · JavaScript · MIPS Assembly
-**ML / CV:** PyTorch · TensorFlow · YOLOv5 · OpenCV
-**Robotics:** ROS2 · CARLA Simulator · SLAM · A* · EKF
-**Embedded:** Raspberry Pi · Jetson Nano · ESP32 · Arduino
-**Tools:** VS Code · Git · Quartus · SolidWorks · LTSpice
+- **Languages:** Python · C++ · C · MATLAB · Java · Verilog · JavaScript · MIPS Assembly
+- **ML / CV:** PyTorch · TensorFlow · YOLOv5 · OpenCV
+- **Robotics:** ROS2 · CARLA Simulator · SLAM · A* · EKF
+- **Embedded:** Raspberry Pi · Jetson Nano · ESP32 · Arduino
+- **Tools:** VS Code · Git · Quartus · SolidWorks · LTSpice
 
 ---
 
