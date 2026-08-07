@@ -44,7 +44,7 @@ I've led autonomous systems and electrical engineering teams for Monash's Shell 
 | [**Omar-DT**](https://github.com/OA-1234/Omar-DT) | Open-source implementation accompanying my MDPI publication — energy-aware MPC + Dubins path planning for autonomous navigation, validated in CARLA | Python, CARLA, MPC |
 | **Autonomous RC Car Navigation** | Led development of an ML-driven autonomous RC car; CNN-based object detection and path planning on Raspberry Pi + Jetson Nano | PyTorch, ROS2, OpenCV, CARLA |
 | **Autonomous Pi Robot Navigation** | Differential-drive robot with YOLOv5 detection (99%+ accuracy), SLAM localization (±5cm), and A* path planning | Python, YOLOv5, PID, SLAM |
-| **8-Bit Processor on FPGA** | Solo-designed 8-bit processor with full ALU, register file, and memory, verified with custom testbenches | Verilog, Quartus |
+| [**8-Bit Processor on FPGA**](https://github.com/OA-1234/8-Bit-Processor-on-FPGA) | Solo-designed 8-bit processor with full ALU, register file, and memory, verified with custom testbenches | Verilog, Quartus |
 | **Warman Design & Build Robot** | Autonomous ball-collecting robot — 4th place, Australian Warman competition | ESP32, CAD, 3D Printing |
 
 *(Repo links coming soon — check back or reach out if you'd like early access to any of these.)*
