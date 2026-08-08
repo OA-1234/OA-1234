@@ -1,9 +1,6 @@
-
 <!--
 **OA-1234/OA-1234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
-
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
@@ -17,7 +14,7 @@ Here are some ideas to get you started:
 <h1 align="center">Hi, I'm Omar Abdelaty 👋</h1>
 
 <p align="center">
-Mechatronics & Robotics Engineer · Incoming M. Applied Engineering @ Monash University Malaysia (2026)<br>
+Mechatronics & Robotics Engineer · Pursuing M. Applied Engineering @ Monash University Malaysia (2026–)<br>
 Autonomous navigation · Robotics · Embedded Systems · Machine Learning
 </p>
 
@@ -31,7 +28,7 @@ Autonomous navigation · Robotics · Embedded Systems · Machine Learning
 
 ### 🧭 About Me
 
-I'm a Mechatronics and Robotics Engineering graduate from Monash University Malaysia, starting my Master's in Applied Engineering in 2026. I work at the intersection of **autonomous navigation, control systems, and embedded software** — from training reinforcement learning models for self-driving RC cars in CARLA, to designing an 8-bit processor from scratch in Verilog.
+I'm a Mechatronics and Robotics Engineering graduate from Monash University Malaysia, currently pursuing my Master's in Applied Engineering. I work at the intersection of **autonomous navigation, control systems, and embedded software** — from building an autonomous RC car and training reinforcement learning models in CARLA, to designing an 8-bit processor from scratch in Verilog.
 
 I've led autonomous systems and electrical engineering teams for Monash's Shell Eco-marathon program, interned at Petronas, and co-authored a peer-reviewed paper on energy-aware autonomous navigation.
 
@@ -42,10 +39,10 @@ I've led autonomous systems and electrical engineering teams for Monash's Shell 
 | Project | Description | Stack |
 |---|---|---|
 | [**Omar-DT**](https://github.com/OA-1234/Omar-DT) | Open-source implementation accompanying my MDPI publication — energy-aware MPC + Dubins path planning for autonomous navigation, validated in CARLA | Python, CARLA, MPC |
-| **Autonomous RC Car Navigation** | Led development of an ML-driven autonomous RC car; CNN-based object detection and path planning on Raspberry Pi + Jetson Nano | PyTorch, ROS2, OpenCV, CARLA |
-| **Autonomous Pi Robot Navigation** | Differential-drive robot with YOLOv5 detection (99%+ accuracy), SLAM localization (±5cm), and A* path planning | Python, YOLOv5, PID, SLAM |
+| **Autonomous RC Car Navigation** *(ongoing)* | Leading development of an ML-driven autonomous RC car; CNN-based object detection and path planning on Raspberry Pi + Jetson Nano | PyTorch, ROS2, OpenCV, CARLA |
 | [**8-Bit Processor on FPGA**](https://github.com/OA-1234/8-Bit-Processor-on-FPGA) | Solo-designed 8-bit processor with full ALU, register file, and memory, verified with custom testbenches | Verilog, Quartus |
-| **Warman Design & Build Robot** | Autonomous ball-collecting robot — 4th place, Australian Warman competition | ESP32, CAD, 3D Printing |
+| **Fruits Detection & Classification** | Custom-trained YOLO model for real-time fruit detection and classification | Python, YOLO, OpenCV |
+| **Warman Design & Build Robot** | Team robot for the Australian Warman competition — 4th place campus-wide | ESP32, CAD, 3D Printing |
 
 *(Repo links coming soon — check back or reach out if you'd like early access to any of these.)*
 
