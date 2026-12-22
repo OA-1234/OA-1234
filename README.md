@@ -26,7 +26,6 @@ I led the autonomous programming, electrical and propulsion teams for Shell Eco-
 | Project | Description | Stack |
 |---|---|---|
 | [**Omar-DT**](https://github.com/OA-1234/Omar-DT) | Code for my MDPI paper: energy-aware MPC with Dubins path planning, validated in CARLA. 30.7% lower mean power and 12.5% lower total energy than the baseline | Python, CARLA, MPC |
-| **Dual-Mode HIL & On-Track Testbed** *(Master's project, ongoing)* | The same auto-generated firmware runs in hardware-in-the-loop against a digital twin and on a 1/10-scale RC car, to verify energy-aware MPC against a PID baseline. Sponsored by Vista 1 Labs | C, TwinSimulate, Raspberry Pi |
 | **Autonomous RC Car Navigation** *(ongoing)* | CNN-based object detection and path planning from camera and LiDAR data on a Raspberry Pi and Jetson Nano, with response times under 50 ms | PyTorch, ROS 2, OpenCV |
 | **Autonomous Pi Robot** | YOLOv5 fruit detection at over 99% accuracy and 30 FPS, and SLAM with ArUco markers localising to ±5 cm; zero collisions over 20 runs | Python, YOLOv5, SLAM, PID |
 | [**8-Bit Processor on FPGA**](https://github.com/OA-1234/8-Bit-Processor-on-FPGA) | Solo-designed 8-bit processor with ALU, registers and memory, verified with testbenches | Verilog, Quartus |
